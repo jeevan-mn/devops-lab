@@ -1,1 +1,1 @@
-print("Devops lab ia2")
+print("Devops ia2")
